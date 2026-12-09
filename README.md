@@ -53,3 +53,10 @@ Each subfolder is one skill. Point your agent tooling at the folder, or import a
 | yahoo-finance | Yahoo Finance Data API |
 
 Also published on [Agensi](https://www.agensi.io) and [mcprush](https://mcprush.com/kopachelli).
+
+## Get these skills
+
+- **Agensi**: search "Kopachelli" — individual skills $9-15, or save 20% with themed bundles (Developer Data API Pack, Crypto & Agent Payments Pack, Agent Reliability Engineering Pack, MCP Builder Pack, Freelance Growth Pack)
+- **mcprush**: [publisher page](https://mcprush.com/kopachelli) — same catalog, plus our free MCP servers
+
+Free entry points: **SODA Query Cheatsheet** and **x402 Quickstart Check** on Agensi.
